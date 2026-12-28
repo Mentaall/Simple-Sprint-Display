@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "sprintdisplay",
+  "version": "${version}",
+  "name": "Sprint Display",
+  "description": "A simple, very customizable sprint indicator. Configure it through Mod Menu.",
+  "authors": [
+    "Me!"
+  ],
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.sprintdisplay.SprintDisplayClient"
+    ],
+    "modmenu": [
+      "com.sprintdisplay.ModMenuIntegration"
+    ]
+  },
+  "recommends": {
+    "modmenu": "*"
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
