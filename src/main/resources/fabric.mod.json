@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "distinctguis",
+	"version": "${version}",
+	"name": "Distinct GUIs",
+	"description": "Set a different GUI scale for each part of the HUD and for menus.",
+	"authors": [
+		"Distinct"
+	],
+	"license": "CC0-1.0",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"distinct.guis.client.DistinctGUIsClient"
+		],
+		"modmenu": [
+			"distinct.guis.client.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		{
+			"config": "distinctguis.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
